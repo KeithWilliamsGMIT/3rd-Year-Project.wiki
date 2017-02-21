@@ -1,4 +1,12 @@
-This page contains information about the technologies chosen for this project.
+This page contains information about the technologies chosen for this project. The project is broken down into a front end and a back end.
 
-+ Angular 2
-+ Python (Flask)
+#### Front End
+The front end of this application was developed using the Angular 2 framework. This allowed me to take advantage of TypeScript which is a superset of Javascript and offers more structure.
+
+A module bundler tool was also required as TypeScript cannot be rendered in a browser. Webpack was the module bundler of choice as it is considered the de facto standard. According to the [Angular docs](https://angular.io/docs/ts/latest/guide/webpack.html):
+> Webpack is a popular module bundler, a tool for bundling application source code in convenient chunks and for loading that code from a server into a browser.
+
+#### Back End
+This project also includes an API, written in Python using the Flask micro framework. The API is primarily used to interact with the databases and manage user authentication. More information on the API is available on the [Features](https://github.com/KeithWilliamsGMIT/3rd-Year-Project/wiki/Features) page of this Wiki.
+
+Two databases are used in this project. The first is Redis, which is an in-memory key-value store. Redis is used for sending messages. The second database that is used is MongoDB, which is a document store. Since Redis is an in-memory database it was necessary to use another database for persistence.
