@@ -12,7 +12,7 @@ Also, I had already created an account for a previous module and was familiar wi
 | ------------- | ------------------- |
 | OS            | Windows Server 2012 |
 | Instance Type | t2.micro            |
-| Storage       | 20GB                |
+| Storage       | 30GB                |
 
 For more details, go to [https://aws.amazon.com/ec2/instance-types/](https://aws.amazon.com/ec2/instance-types/).
 
@@ -28,14 +28,14 @@ Redis for Windows can be downloaded from [https://github.com/rgl/redis/downloads
 MongoDB can be downloaded from [https://www.mongodb.com/download-center#community
 ](https://www.mongodb.com/download-center#community). Once downloaded, run the installer and restart the server.
 
-MongoDB should now be installed at ```C:\Program Files\MongoDB```. Create a new folder ```C:\data\db```. To start MongoDB, open a command prompt and enter the following commands.
+MongoDB should now be installed at ```C:\Program Files\MongoDB```. Create a new folder ```C:\data\db```. This is where MongoDB stores its data. To start MongoDB, open a command prompt and enter the following commands.
 
 ```
 cd C:\Program Files\MongoDB\Server\3.4\bin
 mongod.exe
 ```
 
-Further instructions for installing MongoDB on Windows can be found [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/).
+This path might vary depending on the version of MongoDB you installed. Further instructions for installing MongoDB on Windows can be found [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/).
 
 ##### Python
 Python 3 is required to run this application. It can be downloaded from [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/). After you run the installer check that it installed correctly and that it is python 3 by running ```python -V``` in the command prompt to check the version.
