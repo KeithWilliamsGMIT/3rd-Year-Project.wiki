@@ -1,12 +1,11 @@
 This page documents the views, API and features that are either already implemented or possibly will be implemented in the future.
 
 ### Views
-This application will have five views, which are given in the table below with their corresponding URLs.
+This application will have four views, which are given in the table below with their corresponding URLs.
 
 | View     | URL       |
 | -------- | ----------|
-| Register | /register |
-| Login    | /login    |
+| Account  | /account  |
 | Search   | /search   |
 | Contacts | /contacts |
 | Messages | /messages |
@@ -16,8 +15,8 @@ The goal of the MVP is to allow users to find other users and send plain text me
 
 | Feature           | View          | Endpoint                                        | Type   | Data                |
 | ----------------- |:-------------:| ----------------------------------------------- | ------ | ------------------- |
-| Register          | Home          | /api/register                                   | POST   | Username & Password |
-| Login             | Home          | /api/login                                      | POST   | Username & Password |
+| Sign Up           | Account       | /api/register                                   | POST   | Username & Password |
+| Login             | Account       | /api/login                                      | POST   | Username & Password |
 | Search Contacts   | Search        | /api/&lt;username&gt;/search                    | GET    | Username            |
 | Add Contact       | Search        | /api/&lt;username&gt;/contacts/&lt;username&gt; | POST   |                     |
 | Remove Contact    | Contacts      | /api/&lt;username&gt;/contacts/&lt;username&gt; | DELETE |                     |
