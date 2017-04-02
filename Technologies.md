@@ -13,3 +13,7 @@ A module bundler tool was also required as TypeScript and Sass cannot be rendere
 This project also includes an API, written in Python using the [Flask](http://flask.pocoo.org/) micro framework. The API is primarily used to interact with the databases and manage user authentication. More information on the API is available on the [Features](https://github.com/KeithWilliamsGMIT/3rd-Year-Project/wiki/Features) page of this Wiki.
 
 Two databases are used in this project. The first is [Redis](https://redis.io/), which is an in-memory key-value store. Redis is used for sending messages. The second database that is used is [MongoDB](https://www.mongodb.com/), which is a document store. Since Redis is an in-memory database it was necessary to use another database for persistence.
+
+Python interacts with these databases though the two drivers listed below.
++ [Redis driver](https://pypi.python.org/pypi/redis)
++ [Python driver](https://pypi.python.org/pypi/pymongo)
