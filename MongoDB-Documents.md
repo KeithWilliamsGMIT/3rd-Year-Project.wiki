@@ -20,7 +20,9 @@ Contact documents are stored in a collection called `contacts-collection`.
 ```
 {
     "_id" : ObjectId("58df947c65a8b04fd46cd454"),
-    "contacts": ["user1", "user2"]
+    "contacts": ["user1", "user2"],
+    "created": "2017-04-01T11:12:35.033769",
+    "channel": "ce5796de-1ead-11e7-bc6a-b8ee65398389"
 }
 ```
 
