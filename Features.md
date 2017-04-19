@@ -23,7 +23,7 @@ The goal of the MVP is to allow users to find other users and send plain text me
 | Retrieve Contacts | Contacts      | /api/contacts                  | GET    |                     |
 | Choose Contact    | Contacts      | /api/contacts/&lt;username&gt; | GET    |                     |
 | Retrieve Messages | Messages      | /api/&lt;channel&gt;/messages  | GET    | Last Id & Step size |
-| Send Message      | Messages      | /api/&lt;channel&gt;/message   | POST   | Sender & Message    |
+| Send Message      | Messages      | /api/&lt;channel&gt;/message   | POST   | Message             |
 
 All the endpoints, except registration and login, should require the user to be authenticated.
 
