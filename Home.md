@@ -1,4 +1,4 @@
-<img align="left" src="https://github.com/KeithWilliamsGMIT/3rd-Year-Project/blob/master/WIKI.png" alt="Chatter"/>
+<img align="left" src="https://github.com/KeithWilliamsGMIT/3rd-Year-Project/blob/master/wiki/WIKI.png" alt="Chatter"/>
 
 ### Introduction
 This is my 3rd year college project. The aim of this project was to tie together material I've learned from a number of modules into a single project. For this project I decided to develop a messaging webapp called Chatter. The goals for this webapp were to be cross-platform, fast, user friendly, reliable and developed using best practices. Creating a feature rich application was not one of the goals due to the time allowed for the project. These goals influenced many of the decisions made during the project, such as how to design the user interface and what technologies to use. The expected outcome was to have a working messaging application that people can use. It is currently available at [http://35.163.94.108/](http://35.163.94.108/).
